@@ -1,0 +1,14 @@
+body{background:#0f172a;color:white;font-family:Arial;padding:20px}
+.card{background:#111827;padding:15px;margin:15px;border-radius:10px}
+.btn{padding:8px 14px;border:none;border-radius:6px;cursor:pointer}
+.primary{background:#3b82f6;color:white}
+.secondary{background:#1f2937;color:white;margin-top:8px}
+.hidden{display:none}
+.sticker-preview-wrapper{display:flex;justify-content:center}
+.sticker-preview{width:100mm;height:140mm;background:white;color:black;padding:6mm;transform:scale(.45);transform-origin:top}
+.box{border:2px solid black;margin-bottom:4mm;padding:3mm}
+.desc-text{font-size:20px;font-weight:700;text-align:center}
+.basic-title{font-size:22px;font-weight:900;text-align:left;margin-bottom:3mm}
+.basic-line{font-size:18px;font-weight:700;margin:2mm 0}
+.qty-title{font-size:18px;font-weight:800;margin-bottom:2mm}
+.qty-line{font-size:20px;font-weight:700}

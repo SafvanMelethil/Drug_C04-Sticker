@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>Drug Sticker Generator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="app-container">
+<header class="app-header">
+<h1>Shipment Sticker – Drug Data</h1>
+</header>
+
+<section class="card">
+<h2>Material Number</h2>
+<input type="text" id="materialInput" placeholder="103752"/>
+<button id="previewBtn" class="btn primary">Preview</button>
+<p id="message"></p>
+</section>
+
+<section id="batchSection" class="card hidden">
+<h2>Select Batch</h2>
+<div id="batchList"></div>
+</section>
+
+<section class="card">
+<h2>Preview (10cm × 14cm)</h2>
+<div class="sticker-preview-wrapper">
+<div class="sticker-preview">
+
+<div class="box desc-box">
+<div id="previewDescription" class="desc-text">Material Description</div>
+</div>
+
+<div class="box basic-box">
+<div class="basic-line" id="previewBatch">Batch: </div>
+<div class="basic-line" id="previewExpire">Expire: </div>
+<div class="basic-line" id="previewStorage">Storage Bin: </div>
+</div>
+
+<div class="box qty-box">
+<div class="qty-title">Quantity</div>
+<div class="qty-line" id="previewQuantity">______________</div>
+</div>
+
+</div>
+</div>
+<button id="downloadBtn" class="btn secondary" disabled>Download PDF</button>
+</section>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

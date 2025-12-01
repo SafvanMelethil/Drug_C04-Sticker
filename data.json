@@ -1,0 +1,282 @@
+[
+  {
+    "materialNo": "103752",
+    "description": "Butrans 10 Mcg/Hour Transdermal Patch",
+    "storageBin": "R01-004",
+    "batch": "70545B203",
+    "sled": "2027-04-30"
+  },
+  {
+    "materialNo": "103751",
+    "description": "Butrans 5 Mcg/Hour Transderm Patch",
+    "storageBin": "R01-010",
+    "batch": "70135A206",
+    "sled": "2027-01-31"
+  },
+  {
+    "materialNo": "103917",
+    "description": "Concentia 18 Mg 30 Tab.",
+    "storageBin": "R01-010",
+    "batch": "LC91836",
+    "sled": "2027-03-31"
+  },
+  {
+    "materialNo": "103918",
+    "description": "Concentia 36 Mg 30 Tab",
+    "storageBin": "R01-010",
+    "batch": "LC91330",
+    "sled": "2027-01-31"
+  },
+  {
+    "materialNo": "103918",
+    "description": "Concentia 36 Mg 30 Tab",
+    "storageBin": "R01-010",
+    "batch": "LC91397",
+    "sled": "2027-03-31"
+  },
+  {
+    "materialNo": "103782",
+    "description": "Concerta Extended Release 36 Mg Tab",
+    "storageBin": "R01-002",
+    "batch": "2136873",
+    "sled": "2026-09-30"
+  },
+  {
+    "materialNo": "100747",
+    "description": "Conventin 300Mg 30Caps.",
+    "storageBin": "R01-010",
+    "batch": "2507350",
+    "sled": "2027-08-02"
+  },
+  {
+    "materialNo": "100748",
+    "description": "Conventin 400Mg 30Caps",
+    "storageBin": "R01-010",
+    "batch": "2408369",
+    "sled": "2027-08-02"
+  },
+  {
+    "materialNo": "100802",
+    "description": "Curacne 10Mg 30Caps.",
+    "storageBin": "R01-006",
+    "batch": "HR804570",
+    "sled": "2027-08-31"
+  },
+  {
+    "materialNo": "103780",
+    "description": "Durogesic   MATRIX  50 MU 5 PATCH",
+    "storageBin": "R01-010",
+    "batch": "QAB1H00",
+    "sled": "2025-12-31"
+  },
+  {
+    "materialNo": "103779",
+    "description": "Durogesic Tts 25",
+    "storageBin": "R01-010",
+    "batch": "QAB1100",
+    "sled": "2025-12-31"
+  },
+  {
+    "materialNo": "104188",
+    "description": "Lebalin 150Mg X 56 Caps",
+    "storageBin": "R01-010",
+    "batch": "BZ3135",
+    "sled": "2028-02-29"
+  },
+  {
+    "materialNo": "104186",
+    "description": "Lebalin 75Mg X 14 Caps",
+    "storageBin": "R01-010",
+    "batch": "BX0906",
+    "sled": "2026-08-28"
+  },
+  {
+    "materialNo": "104186",
+    "description": "Lebalin 75Mg X 14 Caps",
+    "storageBin": "R01-010",
+    "batch": "BZ2788",
+    "sled": "2027-11-30"
+  },
+  {
+    "materialNo": "104187",
+    "description": "Lebalin 75Mg X 56 Caps",
+    "storageBin": "R01-010",
+    "batch": "BX3585",
+    "sled": "2027-03-31"
+  },
+  {
+    "materialNo": "104187",
+    "description": "Lebalin 75Mg X 56 Caps",
+    "storageBin": "R01-010",
+    "batch": "BZ2342",
+    "sled": "2027-11-30"
+  },
+  {
+    "materialNo": "104569",
+    "description": "Lyrica 300 Mg 56 Caps.",
+    "storageBin": "R01-010",
+    "batch": "LY6866",
+    "sled": "2027-11-30"
+  },
+  {
+    "materialNo": "103753",
+    "description": "Mst Continus 10 Mg",
+    "storageBin": "R01-003",
+    "batch": "266904",
+    "sled": "2027-04-30"
+  },
+  {
+    "materialNo": "103753",
+    "description": "Mst Continus 10 Mg",
+    "storageBin": "R01-003",
+    "batch": "273334",
+    "sled": "2028-05-31"
+  },
+  {
+    "materialNo": "103754",
+    "description": "Mst Continus 30 Mg",
+    "storageBin": "R01-003",
+    "batch": "272751",
+    "sled": "2028-05-31"
+  },
+  {
+    "materialNo": "104574",
+    "description": "Neurontin 400 Mg 50 Caps",
+    "storageBin": "R01-010",
+    "batch": "LN8219",
+    "sled": "2027-07-31"
+  },
+  {
+    "materialNo": "104179",
+    "description": "Oxynorm 10Mg Caps",
+    "storageBin": "R01-010",
+    "batch": "273741",
+    "sled": "2029-05-12"
+  },
+  {
+    "materialNo": "104180",
+    "description": "Oxynorm 20Mg Caps",
+    "storageBin": "R01-010",
+    "batch": "273743",
+    "sled": "2029-05-13"
+  },
+  {
+    "materialNo": "104178",
+    "description": "Oxynorm 5Mg Caps",
+    "storageBin": "R01-010",
+    "batch": "273007",
+    "sled": "2029-04-29"
+  },
+  {
+    "materialNo": "103786",
+    "description": "Pregadex 150 Mg Cap",
+    "storageBin": "R01-010",
+    "batch": "1152881",
+    "sled": "2026-12-01"
+  },
+  {
+    "materialNo": "103786",
+    "description": "Pregadex 150 Mg Cap",
+    "storageBin": "R01-010",
+    "batch": "2005538",
+    "sled": "2027-11-10"
+  },
+  {
+    "materialNo": "103785",
+    "description": "Pregadex 75 Mg Cap",
+    "storageBin": "R01-010",
+    "batch": "2002394",
+    "sled": "2027-07-23"
+  },
+  {
+    "materialNo": "103765",
+    "description": "Ritalin 10 Mg Tab",
+    "storageBin": "R01-009",
+    "batch": "B9576V",
+    "sled": "2026-11-30"
+  },
+  {
+    "materialNo": "103758",
+    "description": "Rivotril 2 Mg Tab",
+    "storageBin": "R01-004",
+    "batch": "E2479E2",
+    "sled": "2028-10-31"
+  },
+  {
+    "materialNo": "103759",
+    "description": "Rivotril 2.5 Mg/Ml Oral Solution",
+    "storageBin": "R01-010",
+    "batch": "M2063M1",
+    "sled": "2026-08-31"
+  },
+  {
+    "materialNo": "103784",
+    "description": "Ruatin 20Mg 30 Caps.",
+    "storageBin": "R01-008",
+    "batch": "224M",
+    "sled": "2026-10-01"
+  },
+  {
+    "materialNo": "103924",
+    "description": "TRAMAL 50MG 30CAPS",
+    "storageBin": "R01-001",
+    "batch": "544W01",
+    "sled": "2027-03-31"
+  },
+  {
+    "materialNo": "103772",
+    "description": "Tramal Retard 100 Mg F.C Tab",
+    "storageBin": "R01-001",
+    "batch": "501W03",
+    "sled": "2028-02-29"
+  },
+  {
+    "materialNo": "103761",
+    "description": "Valium 5 Mg Tab",
+    "storageBin": "R01-002",
+    "batch": "E0507E5",
+    "sled": "2029-07-31"
+  },
+  {
+    "materialNo": "103767",
+    "description": "Xanax 0.25 Mg Tab",
+    "storageBin": "R01-010",
+    "batch": "LJ3159",
+    "sled": "2027-01-31"
+  },
+  {
+    "materialNo": "103768",
+    "description": "Xanax 0.5 Mg Tab",
+    "storageBin": "R01-010",
+    "batch": "LR1563",
+    "sled": "2027-03-31"
+  },
+  {
+    "materialNo": "103600",
+    "description": "Xeractan 10Mg 30Caps.",
+    "storageBin": "R01-007",
+    "batch": "1503317",
+    "sled": "2028-02-11"
+  },
+  {
+    "materialNo": "103600",
+    "description": "Xeractan 10Mg 30Caps.",
+    "storageBin": "R01-007",
+    "batch": "1503546",
+    "sled": "2028-01-13"
+  },
+  {
+    "materialNo": "103601",
+    "description": "Xeractan 20Mg 30Caps.",
+    "storageBin": "R01-007",
+    "batch": "1501897",
+    "sled": "2028-01-17"
+  },
+  {
+    "materialNo": "103788",
+    "description": "Zolonia 10 Mg Tab",
+    "storageBin": "R01-010",
+    "batch": "2011573",
+    "sled": "2027-08-17"
+  }
+]
